@@ -1,0 +1,42 @@
+<!--
+Filename: Palindrome.html
+Author: Christian Sprague
+Date: 2024-06-15
+-->
+<!DOCTYPE html>
+<!-- Document language declaration -->
+<html lang="en">
+	<head>
+		<!-- Link to stylesheet that controls page appearance -->
+		<link rel="stylesheet" href="styles2.css">
+		<!-- Set document character encoding -->
+		<meta charset="UTF-8">
+		<!-- Title shown in the browser tab -->
+		<title>Palindrome Checker</title>
+		<!-- Make layout responsive on mobile devices -->
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
+	<body>
+		<!-- Main heading displayed on the page -->
+		<h1>Palindrome Checker</h1>
+
+		<!-- Form: collects a word or phrase from the user -->
+		<!-- `id="myform"` is used by JavaScript to reference the form -->
+		<form id="myform" onsubmit="return checkword(event);">
+			<!-- Label explaining the purpose of the input field -->
+			<label>Enter a word or phrase:</label>
+			<!-- Text input where the user types their phrase -->
+			<input type="text" id="userinput">
+			<!-- Primary button: submits the form and triggers the check -->
+			<button type="submit">Check</button>
+			<!-- Secondary button: intended to reset or try another word -->
+			<button type="submit" onclick="tryagain()">Try Another Word</button>
+		</form>
+
+		<!-- Output container where the result message appears -->
+		<div id="output"></div>
+
+		<!-- Include the JavaScript file that defines the checker logic -->
+		<script src="script.js"></script>
+	</body>
+</html>

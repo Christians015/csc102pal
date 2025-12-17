@@ -1,0 +1,121 @@
+/* Page background, font, alignment and spacing */
+body {
+    /* overall page background color */
+    background-color: lightblue;
+    /* main font family used throughout the page */
+    font-family: Arial, sans-serif;
+    /* center-align text content */
+    text-align: center;
+    /* spacing around the page content */
+    padding: 50px;
+}
+
+/* Heading color and spacing */
+h1 {
+    /* color used for the main heading */
+    color: navy;
+    /* space below the heading */
+    margin-bottom: 20px;
+}
+
+/* Paragraph text styling (unused but provided) */
+p {
+    /* default paragraph font size */
+    font-size: 18px;
+    /* paragraph text color */
+    color: darkslategray;
+}
+
+/* Form spacing */
+form {
+    /* add vertical spacing above the form */
+    margin-top: 30px;
+}
+
+/* Label appearance */
+label {
+    /* larger label font size for readability */
+    font-size: 20px;
+    /* emphasize the label text */
+    font-weight: bold;
+}
+
+/* Input text field styling */
+input[type="text"] {
+    /* internal padding for the text field */
+    padding: 10px;
+    /* font size inside the input */
+    font-size: 16px;
+    /* external margin around the input */
+    margin: 10px;
+    /* border styling for the input */
+    border: 2px solid navy;
+    /* rounded corners */
+    border-radius: 5px;
+}
+
+/* Button base styles */
+button {
+    /* padding inside the button */
+    padding: 10px 20px;
+    /* font size for button label */
+    font-size: 16px;
+    /* button text color */
+    color: white;
+    /* button background color */
+    background-color: navy;
+    /* remove default border */
+    border: none;
+    /* rounded corners for buttons */
+    border-radius: 5px;
+    /* show pointer cursor on hover */
+    cursor: pointer;
+}
+
+/* Hover state for buttons */
+button:hover {
+    /* slightly darker blue when hovered */
+    background-color: darkblue;
+}
+
+/* Output container styling */
+output {
+    /* spacing above output */
+    margin-top: 30px;
+    /* larger text for result messages */
+    font-size: 20px;
+    /* padding around the result box */
+    padding: 20px;
+    /* emphasize output text */
+    font-weight: bold;
+}
+
+/* Styles applied when the result is a palindrome */
+.palindrome {
+    /* green color indicates success */
+    color: green;
+    /* padding for the result box */
+    padding: 15px;
+    /* rounded corners for visual polish */
+    border-radius: 5px;
+}
+
+/* Styles applied when the result is not a palindrome */
+.not-palindrome {
+    /* red color indicates failure */
+    color: red;
+    /* padding for the result box */
+    padding: 15px;
+    /* rounded corners for visual polish */
+    border-radius: 5px;
+}
+
+/* Styles applied for error state (e.g., empty input) */
+.error {
+    /* yellow text to highlight an error */
+    color: yellow;
+    /* padding for the error box */
+    padding: 15px;
+    /* rounded corners */
+    border-radius: 5px;
+}
